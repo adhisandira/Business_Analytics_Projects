@@ -17,7 +17,7 @@ The project focuses on five key business areas:
 4. **Seller Operations:** Examine seller contributions and order processing efficiency.
 5. **Delivery and Customer Satisfaction:** Evaluate delivery reliability and its relationship with customer review scores.
 
-## Tools & Technologies
+## Tools
 
 | Tool | Application |
 |---|---|
