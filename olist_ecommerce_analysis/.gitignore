@@ -1,0 +1,17 @@
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+
+# Jupyter
+*.ipynb_checkpoints/
+
+# Environment and credentials
+.env
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.bak
+~$*
