@@ -1,0 +1,5 @@
+# Normalize line endings
+* text=auto
+
+# Recognize SQL files as SQL
+*.sql linguist-language=SQL
