@@ -12,7 +12,7 @@ This project analyzes Uber trip data to understand travel patterns, peak demand 
 
 ## Analysis Scope
 
-### 1. Trip Patterns by Category
+### 1. **[Trip Patterns by Category](queries/trip_patterns.sql)**
 
 Analyze travel patterns based on:
 
@@ -25,14 +25,14 @@ The analysis is segmented by:
 - User category (Business and Personal)
 - Day type (Weekday and Weekend)
 
-### 2. Peak Hour Analysis
+### 2. **[Peak Hour Analysis](queries/peak_hour_analysis.sql)**
 
 Identify peak demand periods by analyzing:
 
 - Total trips by hour on weekdays and weekends
 - Top 10 busiest day-hour combinations
 
-### 3. Trip Efficiency Analysis
+### 3. **[Trip Efficiency Analysis](queries/trip_efficiency_analysis.sql)**
 
 Evaluate trip efficiency using average speed (km/h).
 
